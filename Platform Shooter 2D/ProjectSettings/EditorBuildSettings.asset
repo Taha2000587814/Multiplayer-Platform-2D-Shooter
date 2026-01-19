@@ -4,7 +4,11 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
-  m_UseUCBPForAssetBundles: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/QuantumSampleMenu.unity
+    guid: 22c911274832d4447b1e34d1666af599
+  - enabled: 1
+    path: Assets/Scenes/QuantumGameScene.unity
+    guid: 95b1f946bd81f6747a7675e048a3eeac
+  m_configObjects: {}
